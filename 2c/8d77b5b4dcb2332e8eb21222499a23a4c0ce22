@@ -1,0 +1,244 @@
+.github/workflows/ios.yml
+  h_e90f0321dd544b 1-22
+LICENSE
+  h_e90f0321dd544b 1-21
+README.md
+  h_e90f0321dd544b 1-42
+capacitor/capacitor.config.json
+  h_e90f0321dd544b 1-5
+capacitor/ios/.gitignore
+  h_e90f0321dd544b 1-13
+capacitor/ios/App/App.xcodeproj/project.pbxproj
+  h_e90f0321dd544b 1-372
+capacitor/ios/App/App.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_e90f0321dd544b 1-8
+capacitor/ios/App/App/App.swift
+  h_e90f0321dd544b 1-20
+capacitor/ios/App/App/AppDelegate.swift
+  h_e90f0321dd544b 1-25
+capacitor/ios/App/App/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_e90f0321dd544b 1-14
+capacitor/ios/App/App/Assets.xcassets/Contents.json
+  h_e90f0321dd544b 1-6
+capacitor/ios/App/App/Assets.xcassets/Splash.imageset/Contents.json
+  h_e90f0321dd544b 1-23
+capacitor/ios/App/App/Base.lproj/LaunchScreen.storyboard
+  h_e90f0321dd544b 1-32
+capacitor/ios/App/App/CapacitorView.swift
+  h_e90f0321dd544b 1-10
+capacitor/ios/App/App/Info.plist
+  h_e90f0321dd544b 1-52
+capacitor/ios/App/App/SceneDelegate.swift
+  h_e90f0321dd544b 1-6
+capacitor/ios/App/CapApp-SPM/.gitignore
+  h_e90f0321dd544b 1-10
+capacitor/ios/App/CapApp-SPM/Package.swift
+  h_e90f0321dd544b 1-24
+capacitor/ios/App/CapApp-SPM/README.md
+  h_e90f0321dd544b 1-5
+capacitor/ios/App/CapApp-SPM/Sources/CapApp-SPM/CapApp-SPM.swift
+  h_e90f0321dd544b 1
+capacitor/package-lock.json
+  h_e90f0321dd544b 1-1149
+capacitor/package.json
+  h_e90f0321dd544b 1-18
+capacitor/www/index.html
+  h_e90f0321dd544b 1
+expo/.claude/settings.json
+  h_e90f0321dd544b 1-5
+expo/.gitignore
+  h_e90f0321dd544b 1-41
+expo/App.tsx
+  h_e90f0321dd544b 1-20
+expo/LICENSE
+  h_e90f0321dd544b 1-21
+expo/app.json
+  h_e90f0321dd544b 1-25
+expo/index.ts
+  h_e90f0321dd544b 1-8
+expo/package.json
+  h_e90f0321dd544b 1-22
+expo/tsconfig.json
+  h_e90f0321dd544b 1-6
+flutter/.gitignore
+  h_e90f0321dd544b 1-48
+flutter/.metadata
+  h_e90f0321dd544b 1-33
+flutter/README.md
+  h_e90f0321dd544b 1-17
+flutter/analysis_options.yaml
+  h_e90f0321dd544b 1-34
+flutter/android/.gitignore
+  h_e90f0321dd544b 1-14
+flutter/android/app/build.gradle.kts
+  h_e90f0321dd544b 1-49
+flutter/android/app/src/debug/AndroidManifest.xml
+  h_e90f0321dd544b 1-7
+flutter/android/app/src/main/AndroidManifest.xml
+  h_e90f0321dd544b 1-45
+flutter/android/app/src/main/kotlin/com/xenoci/xenoci_flutter/MainActivity.kt
+  h_e90f0321dd544b 1-5
+flutter/android/app/src/main/res/drawable-v21/launch_background.xml
+  h_e90f0321dd544b 1-12
+flutter/android/app/src/main/res/drawable/launch_background.xml
+  h_e90f0321dd544b 1-12
+flutter/android/app/src/main/res/values-night/styles.xml
+  h_e90f0321dd544b 1-18
+flutter/android/app/src/main/res/values/styles.xml
+  h_e90f0321dd544b 1-18
+flutter/android/app/src/profile/AndroidManifest.xml
+  h_e90f0321dd544b 1-7
+flutter/android/build.gradle.kts
+  h_e90f0321dd544b 1-24
+flutter/android/gradle.properties
+  h_e90f0321dd544b 1-6
+flutter/android/gradle/wrapper/gradle-wrapper.properties
+  h_e90f0321dd544b 1-5
+flutter/android/settings.gradle.kts
+  h_e90f0321dd544b 1-26
+flutter/ios/.gitignore
+  h_e90f0321dd544b 1-34
+flutter/ios/Flutter/AppFrameworkInfo.plist
+  h_e90f0321dd544b 1-24
+flutter/ios/Flutter/Debug.xcconfig
+  h_e90f0321dd544b 1
+flutter/ios/Flutter/Release.xcconfig
+  h_e90f0321dd544b 1
+flutter/ios/Runner.xcodeproj/project.pbxproj
+  h_e90f0321dd544b 1-647
+flutter/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+  h_e90f0321dd544b 1-7
+flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_e90f0321dd544b 1-8
+flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  h_e90f0321dd544b 1-8
+flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+  h_e90f0321dd544b 1-119
+flutter/ios/Runner.xcworkspace/contents.xcworkspacedata
+  h_e90f0321dd544b 1-7
+flutter/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+  h_e90f0321dd544b 1-8
+flutter/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+  h_e90f0321dd544b 1-8
+flutter/ios/Runner/AppDelegate.swift
+  h_e90f0321dd544b 1-16
+flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+  h_e90f0321dd544b 1-122
+flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+  h_e90f0321dd544b 1-23
+flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+  h_e90f0321dd544b 1-5
+flutter/ios/Runner/Base.lproj/LaunchScreen.storyboard
+  h_e90f0321dd544b 1-37
+flutter/ios/Runner/Base.lproj/Main.storyboard
+  h_e90f0321dd544b 1-26
+flutter/ios/Runner/Info.plist
+  h_e90f0321dd544b 1-70
+flutter/ios/Runner/Runner-Bridging-Header.h
+  h_e90f0321dd544b 1
+flutter/ios/Runner/SceneDelegate.swift
+  h_e90f0321dd544b 1-6
+flutter/ios/RunnerTests/RunnerTests.swift
+  h_e90f0321dd544b 1-13
+flutter/lib/main.dart
+  h_e90f0321dd544b 1-122
+flutter/pubspec.lock
+  h_e90f0321dd544b 1-250
+flutter/pubspec.yaml
+  h_e90f0321dd544b 1-90
+flutter/test/widget_test.dart
+  h_e90f0321dd544b 1-30
+react-native/.bundle/config
+  h_e90f0321dd544b 1-2
+react-native/.eslintrc.js
+  h_e90f0321dd544b 1-4
+react-native/.gitignore
+  h_e90f0321dd544b 1-75
+react-native/.prettierrc.js
+  h_e90f0321dd544b 1-5
+react-native/.watchmanconfig
+  h_e90f0321dd544b 1
+react-native/App.tsx
+  h_e90f0321dd544b 1-45
+react-native/Gemfile
+  h_e90f0321dd544b 1-17
+react-native/README.md
+  h_e90f0321dd544b 1-97
+react-native/__tests__/App.test.tsx
+  h_e90f0321dd544b 1-13
+react-native/android/app/build.gradle
+  h_e90f0321dd544b 1-119
+react-native/android/app/proguard-rules.pro
+  h_e90f0321dd544b 1-10
+react-native/android/app/src/main/AndroidManifest.xml
+  h_e90f0321dd544b 1-27
+react-native/android/app/src/main/java/com/xenocirn/MainActivity.kt
+  h_e90f0321dd544b 1-22
+react-native/android/app/src/main/java/com/xenocirn/MainApplication.kt
+  h_e90f0321dd544b 1-27
+react-native/android/app/src/main/res/drawable/rn_edit_text_material.xml
+  h_e90f0321dd544b 1-37
+react-native/android/app/src/main/res/values/strings.xml
+  h_e90f0321dd544b 1-3
+react-native/android/app/src/main/res/values/styles.xml
+  h_e90f0321dd544b 1-9
+react-native/android/build.gradle
+  h_e90f0321dd544b 1-21
+react-native/android/gradle.properties
+  h_e90f0321dd544b 1-49
+react-native/android/gradle/wrapper/gradle-wrapper.properties
+  h_e90f0321dd544b 1-7
+react-native/android/gradlew
+  h_e90f0321dd544b 1-248
+react-native/android/gradlew.bat
+  h_e90f0321dd544b 1-98
+react-native/android/settings.gradle
+  h_e90f0321dd544b 1-6
+react-native/app.json
+  h_e90f0321dd544b 1-4
+react-native/babel.config.js
+  h_e90f0321dd544b 1-3
+react-native/index.js
+  h_e90f0321dd544b 1-9
+react-native/ios/.xcode.env
+  h_e90f0321dd544b 1-11
+react-native/ios/Podfile
+  h_e90f0321dd544b 1-34
+react-native/ios/XenociRN.xcodeproj/project.pbxproj
+  h_e90f0321dd544b 1-479
+react-native/ios/XenociRN.xcodeproj/xcshareddata/xcschemes/XenociRN.xcscheme
+  h_e90f0321dd544b 1-88
+react-native/ios/XenociRN/AppDelegate.swift
+  h_e90f0321dd544b 1-11
+react-native/ios/XenociRN/Images.xcassets/AppIcon.appiconset/Contents.json
+  h_e90f0321dd544b 1-53
+react-native/ios/XenociRN/Images.xcassets/Contents.json
+  h_e90f0321dd544b 1-6
+react-native/ios/XenociRN/Info.plist
+  h_e90f0321dd544b 1-78
+react-native/ios/XenociRN/LaunchScreen.storyboard
+  h_e90f0321dd544b 1-47
+react-native/ios/XenociRN/PrivacyInfo.xcprivacy
+  h_e90f0321dd544b 1-37
+react-native/ios/XenociRN/SceneDelegate.swift
+  h_e90f0321dd544b 1-56
+react-native/jest.config.js
+  h_e90f0321dd544b 1-3
+react-native/metro.config.js
+  h_e90f0321dd544b 1-11
+react-native/package.json
+  h_e90f0321dd544b 1-42
+react-native/tsconfig.json
+  h_e90f0321dd544b 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c8d77b5b4dcb2332e8eb21222499a23a4c0ce22",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
