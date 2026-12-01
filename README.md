@@ -32,6 +32,7 @@ Connect your account or organization first with `box ci connect --personal` or `
 
 ## Guides
 
+- [Move an iOS workflow off `macos-latest`](MIGRATE.md)
 - [Build an iOS app on Windows](https://docs.xenoci.com/guides/build-ios-app-on-windows)
 - [Flutter iOS from Windows](https://docs.xenoci.com/guides/flutter-ios-from-windows)
 - [Expo iOS without EAS](https://docs.xenoci.com/guides/expo-ios-without-eas)
