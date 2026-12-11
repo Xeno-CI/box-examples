@@ -45,7 +45,7 @@ box results <job id>   # save its files to .box/out/<job id>/
 | --- | --- | --- |
 | 1 | The build or the tests failed | Read the `file:line:col` errors it printed, or `.box/out/<job id>/why.txt`; fix the code and run the same command again |
 | 2 | The command was wrong | Read the message: it names the option to fix |
-| 3 | A problem on our side | Run the same command again; if it repeats, `box report-issue` |
+| 3 | A problem on our side, or the server refused the job (for example an empty balance) | Read the message first: if it says the balance is empty, follow it (see below); otherwise run the same command again, and if it repeats, `box report-issue` |
 | 4 | Not signed in | `box login`, show the user the link |
 | 5 | A person has to decide | Ask the user what the message asks |
 | 130 | Cancelled | Nothing to fix |
