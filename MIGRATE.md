@@ -31,7 +31,7 @@ jobs:
 1. Install box and sign in with GitHub:
 
    ```bash
-   curl -fsSL https://xenoci.com/install.sh | sh   # Windows and other installs: docs.xenoci.com
+   curl -fsSL https://xenobox.dev/install.sh | sh   # Windows and other installs: docs.xenobox.dev
    box login
    ```
 
@@ -42,7 +42,7 @@ jobs:
    box ci connect --personal   # a personal account
    ```
 
-   box prints a GitHub install link. Pick the account and the repositories and press Install. The app registers a runner for each job. It cannot read or change your code, pull requests or workflow files ([permissions](https://docs.xenoci.com/ci/github)).
+   box prints a GitHub install link. Pick the account and the repositories and press Install. The app registers a runner for each job. It cannot read or change your code, pull requests or workflow files ([permissions](https://docs.xenobox.dev/ci/github)).
 
 3. Change `runs-on: macos-latest` (or `macos-14`, `macos-15`) to `runs-on: xenoci` in the iOS job and push.
 
@@ -66,7 +66,7 @@ The examples in this repository show the setup steps each framework needs before
 
 ## Cost
 
-iOS build and test time on box is $0.05 per started minute ([pricing](https://docs.xenoci.com/reference/pricing)). Your first GitHub sign-in adds $10 of credit, valid for 1 year. GitHub bills its hosted macOS runners at 10 times the Linux per-minute rate ([GitHub Actions billing](https://docs.github.com/billing/managing-billing-for-github-actions)).
+iOS build and test time on box is $0.05 per started minute ([pricing](https://docs.xenobox.dev/reference/pricing)). Your first GitHub sign-in adds $10 of credit, valid for 1 year. GitHub bills its hosted macOS runners at 10 times the Linux per-minute rate ([GitHub Actions billing](https://docs.github.com/billing/managing-billing-for-github-actions)).
 
 ## Going back
 
