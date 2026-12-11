@@ -20,3 +20,15 @@ jobs:
           xcodebuild -project ios/App/App.xcodeproj -scheme App
           -sdk iphonesimulator -destination 'generic/platform=iOS Simulator'
           CODE_SIGNING_ALLOWED=NO build
+
+  swift-ios:
+    runs-on: xenoci
+    defaults:
+      run:
+        working-directory: swift
+    steps:
+      - uses: actions/checkout@v4
+      - run: >
+          xcodebuild -project Hello.xcodeproj -scheme Hello
+          -destination 'platform=iOS Simulator,name=iPhone 17'
+          CODE_SIGNING_ALLOWED=NO test
