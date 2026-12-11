@@ -1,0 +1,20 @@
+swift/Hello.xcodeproj/project.pbxproj
+  h_e90f0321dd544b 1-39
+swift/Hello.xcodeproj/xcshareddata/xcschemes/Hello.xcscheme
+  h_e90f0321dd544b 1-23
+swift/Hello/HelloApp.swift
+  h_e90f0321dd544b 1-32
+swift/HelloTests/GreetingTests.swift
+  h_e90f0321dd544b 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2e6a11e76ff91e30ad6cdc418d3130adae19a3a1",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
