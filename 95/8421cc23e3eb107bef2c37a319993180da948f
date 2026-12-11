@@ -1,0 +1,18 @@
+.gitignore
+  h_e90f0321dd544b 2
+AGENTS.md
+  h_e90f0321dd544b 48
+README.md
+  h_e90f0321dd544b 22,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "958421cc23e3eb107bef2c37a319993180da948f",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
