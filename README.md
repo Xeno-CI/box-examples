@@ -1,9 +1,10 @@
 # Build and test iOS apps without a Mac: examples for box
 
-Four small apps (Flutter, Expo, React Native, Capacitor) that build and test for iOS from Windows or Linux with [XenoBox](https://xenobox.dev/?ref=gh-examples-readme). Each folder is a plain project made by the framework's own generator. Nothing in them is specific to box.
+Five small apps (SwiftUI, Flutter, Expo, React Native, Capacitor) that build and test for iOS from Windows or Linux with [XenoBox](https://xenobox.dev/?ref=gh-examples-readme). Each folder is a plain project; the framework folders were made by the framework's own generator. Nothing in them is specific to box.
 
 | Folder | Framework | One line |
 | --- | --- | --- |
+| [`swift/`](swift) | SwiftUI, no dependencies (fastest) | `cd swift && box test --platform ios` |
 | [`flutter/`](flutter) | Flutter | `cd flutter && box test --platform ios` |
 | [`expo/`](expo) | Expo (no EAS account) | `cd expo && box screenshot --platform ios out.png` |
 | [`react-native/`](react-native) | React Native | `cd react-native && box build --platform ios` |
