@@ -19,7 +19,7 @@ cd flutter
 box test --platform ios
 ```
 
-XenoBox sends the folder to a real Mac, builds it, runs the tests and returns the log, the test result with file and line, and screenshots. Your first GitHub sign-in adds $10 of credit, valid for 1 year. iOS build and test time is $0.05 per started minute ([pricing](https://docs.xenobox.dev/reference/pricing)).
+XenoBox sends the folder to a real Mac, builds it, runs the tests and returns the log, the test result with file and line, and screenshots. Each GitHub organization gets $10 of Mac time on the 1st of every month (KST); unused free credit does not roll over. After that, iOS build and test time is $0.05 per minute, charged by the second ([pricing](https://docs.xenobox.dev/reference/pricing)).
 
 ## From GitHub Actions
 
