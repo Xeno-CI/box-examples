@@ -19,17 +19,17 @@ cd flutter
 box test --platform ios
 ```
 
-XenoBox sends the folder to a real Mac, builds it, runs the tests and returns the log, the test result with file and line, and screenshots. Your first GitHub sign-in adds $10 of credit, valid for 1 year. iOS build and test time is $0.05 per started minute ([pricing](https://docs.xenobox.dev/reference/pricing)).
+XenoBox sends the folder to a real Mac, builds it, runs the tests and returns the log, the test result with file and line, and screenshots. It is prepaid with no free credit: top up at least $5 for your GitHub organization, and iOS build and test time is $0.025 per minute, billed by the second ([pricing](https://docs.xenobox.dev/reference/pricing)).
 
 ## From GitHub Actions
 
 [`.github/workflows/ios.yml`](.github/workflows/ios.yml) runs the Capacitor app's iOS build on a box Mac with one line:
 
 ```yaml
-runs-on: xenoci
+runs-on: xenobox
 ```
 
-Connect your account or organization first with `box ci connect --personal` or `box ci connect --org` ([guide](https://docs.xenobox.dev/ci/github)). The workflow only runs when started by hand, so forks of this repository do not queue jobs.
+Install the XenoBox GitHub App on your organization and top it up at https://xenobox.dev/usage first ([guide](https://docs.xenobox.dev/runner-setup)). The workflow only runs when started by hand, so forks of this repository do not queue jobs.
 
 ## Guides
 
