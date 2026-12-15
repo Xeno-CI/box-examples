@@ -18,40 +18,23 @@ jobs:
 ```yaml
 jobs:
   ios:
-    runs-on: xenoci
+    runs-on: xenobox
     steps:
       - uses: actions/checkout@v4
       - run: xcodebuild -scheme App -destination 'platform=iOS Simulator,name=iPhone 16' test
 ```
 
-`runs-on: [self-hosted, xenoci]` works too. Jobs with any other label are left for other runners, so your Linux and Android jobs do not move.
+`runs-on: [self-hosted, xenobox]` works too. Jobs with any other label are left for other runners, so your Linux and Android jobs do not move.
 
 ## Steps
 
-1. Install box and sign in with GitHub:
+1. Sign in on [xenobox.dev](https://xenobox.dev) with GitHub and install the [XenoBox GitHub App](https://github.com/apps/xenobox-dev/installations/new) on the GitHub organization that owns the repository. Pick the repositories and press Install. An organization owner does this once. There is no OIDC, secret or token to set up ([guide](https://docs.xenobox.dev/ios/mac-runner)).
 
-   ```bash
-   curl -fsSL https://xenobox.dev/install.sh | sh   # Windows and other installs: docs.xenobox.dev
-   box login
-   ```
+2. Top up the organization's balance from $5 on [xenobox.dev/usage](https://xenobox.dev/usage). A job that starts while the balance is $0 waits on GitHub until you top up.
 
-2. Connect the account that owns the repository:
+3. Change `runs-on: macos-latest` (or `macos-14`, `macos-15`) to `runs-on: xenobox` in the iOS job and push.
 
-   ```bash
-   box ci connect --org        # an organization
-   box ci connect --personal   # a personal account
-   ```
-
-   box prints a GitHub install link. Pick the account and the repositories and press Install. The app registers a runner for each job. It cannot read or change your code, pull requests or workflow files ([permissions](https://docs.xenobox.dev/ci/github)).
-
-3. Change `runs-on: macos-latest` (or `macos-14`, `macos-15`) to `runs-on: xenoci` in the iOS job and push.
-
-4. Watch it:
-
-   ```bash
-   box ci jobs
-   box ci logs <job id> --follow
-   ```
+4. Watch the job on GitHub as usual. Its cost per job is on [xenobox.dev/usage](https://xenobox.dev/usage).
 
 ## Framework notes
 
@@ -66,8 +49,8 @@ The examples in this repository show the setup steps each framework needs before
 
 ## Cost
 
-iOS build and test time on box is $0.05 per started minute ([pricing](https://docs.xenobox.dev/reference/pricing)). Your first GitHub sign-in adds $10 of credit, valid for 1 year. GitHub bills its hosted macOS runners at 10 times the Linux per-minute rate ([GitHub Actions billing](https://docs.github.com/billing/managing-billing-for-github-actions)).
+Mac time on XenoBox is $0.025 a minute, billed by the second from the organization's prepaid balance; there is no free credit ([pricing](https://docs.xenobox.dev/reference/pricing)). GitHub bills its hosted macOS runners at 10 times the Linux per-minute rate ([GitHub Actions billing](https://docs.github.com/billing/managing-billing-for-github-actions)).
 
 ## Going back
 
-Change `runs-on` back to `macos-latest`. To remove the app from the account, run `box ci disconnect <account name>`. Jobs that still ask for `xenoci` stay queued on GitHub until you connect again or change `runs-on`.
+Change `runs-on` back to `macos-latest`. To stop using XenoBox, uninstall the XenoBox app from the organization in GitHub settings. Jobs that still ask for `xenobox` stay queued on GitHub until you install it again or change `runs-on`.
