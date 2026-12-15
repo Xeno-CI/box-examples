@@ -5,7 +5,7 @@ on:
 
 jobs:
   capacitor-ios:
-    runs-on: xenoci
+    runs-on: xenobox-macos-latest
     defaults:
       run:
         working-directory: capacitor
@@ -22,7 +22,7 @@ jobs:
           CODE_SIGNING_ALLOWED=NO build
 
   swift-ios:
-    runs-on: xenoci
+    runs-on: xenobox-macos-latest
     defaults:
       run:
         working-directory: swift
