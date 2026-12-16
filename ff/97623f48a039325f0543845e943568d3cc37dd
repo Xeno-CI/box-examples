@@ -1,0 +1,16 @@
+MIGRATE.md
+  h_e90f0321dd544b 35
+README.md
+  h_e90f0321dd544b 36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ff97623f48a039325f0543845e943568d3cc37dd",
+  "prompts": {},
+  "humans": {
+    "h_e90f0321dd544b": {
+      "author": "001005HS <99410048+001005HS@users.noreply.github.com>"
+    }
+  }
+}
