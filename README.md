@@ -33,7 +33,7 @@ runs-on: xenobox-macos-latest
 
 | 저장소 주인 | 설치할 앱 |
 | --- | --- |
-| 내 개인 계정 | [XenoBox Personal](https://github.com/apps/xenoci-with-personal/installations/new) |
+| 내 개인 계정 | [XenoBox Personal](https://github.com/apps/xenobox-personal/installations/new) |
 | GitHub 조직 | [xenobox.dev](https://github.com/apps/xenobox-dev/installations/new)(조직 오너가 설치) |
 
 잔액은 사람마다 하나(통합 지갑)라 개인 계정과 조직 저장소가 같이 써요. 이 워크플로는 손으로 시작할 때만 돌아서, 이 저장소를 포크해도 잡이 쌓이지 않아요([안내](https://docs.xenobox.dev/quickstart)).
