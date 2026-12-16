@@ -32,7 +32,7 @@ jobs:
 
    | 저장소 주인 | 설치할 앱 |
    | --- | --- |
-   | 내 개인 계정 | [XenoBox Personal](https://github.com/apps/xenoci-with-personal/installations/new) |
+   | 내 개인 계정 | [XenoBox Personal](https://github.com/apps/xenobox-personal/installations/new) |
    | GitHub 조직 | [xenobox.dev](https://github.com/apps/xenobox-dev/installations/new)(조직 오너가 한 번 설치) |
 
 2. [사용량 페이지](https://xenobox.dev/usage)에서 잔액을 $5부터 충전해요. 국내 카드로 선불 충전하고, 구독과 자동 결제는 없어요. 잔액이 $0일 때 시작한 잡은 충전할 때까지 GitHub에서 기다려요.
